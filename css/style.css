@@ -90,24 +90,4 @@ button:hover {
 .delete-button:hover {
     background-color: #630f1e;
 }
-
-@media (max-width: 374px) {
-    .container {
-        width: 100%;
-        margin: 0;
-        padding: 15px;
-        border-radius: 0;
-    }
-
-    form {
-        flex-direction: column;
-    }
-
-    button {
-        width: 100%;
-    }
-
-    .task {
-        align-items: flex-start;
-    }
-}
+```
